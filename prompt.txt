@@ -1,0 +1,5 @@
+Make the best point and click game you can.
+It runs in a desktop browser from static files, offline, played with
+keyboard and mouse. It is original and complete: a painted night-market
+scene with a character, three hotspots, a dialogue line, and an inventory
+strip with two objects. Sari's food cart must serve one last order.
